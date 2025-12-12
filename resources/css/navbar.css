@@ -1,0 +1,134 @@
+/* navbar.css */
+
+/* ======= Navbar ======= */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 72px;
+    height: 100vh;
+    background: #121212;
+    padding: 24px 0 56px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    z-index: 40;
+    border-right: 1px solid rgba(255, 255, 255, 0.03);
+    transition: width 0.3s ease;
+}
+
+.navbar.expanded {
+    width: 200px;
+}
+
+.brand {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-weight: 700;
+    color: #F5EFF7;
+    font-size: 14px;
+    margin-top: 6px;
+    letter-spacing: 0.12em;
+}
+
+.icon-btn1 {
+    width: 56px;
+    height: 32px;
+    border-radius: 16px;
+    border: none;
+    background: #2a2727;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #EADDFF;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: 60px;
+    transition: background 0.2s ease;
+}
+
+.icon-btn1:hover {
+    background: #E8DEF8;
+    color: #2b2a2d;
+}
+
+.icon-item,
+.avatar-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.3s ease;
+}
+
+.icon-btn {
+    width: 56px;
+    height: 36px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #EADDFF;
+    font-size: 20px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: width 0.3s, gap 0.3s, padding 0.3s, transform 0.3s;
+}
+
+.icon-btn:hover {
+    background: #E8DEF8;
+    color: #1d1d1e;
+    transform: translateY(-1px);
+}
+
+.icon-label {
+    opacity: 0;
+    max-width: 0;
+    margin-left: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: opacity 0.3s ease, max-width 0.3s ease, margin-left 0.3s ease;
+}
+
+.navbar.expanded .icon-btn {
+    width: 140px;
+    justify-content: flex-start;
+    padding-left: 12px;
+    gap: 8px;
+}
+
+.navbar.expanded .icon-btn .icon-label {
+    opacity: 1;
+    max-width: 100px;
+    margin-left: 8px;
+}
+
+.avatar-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #ECE6F0;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.navbar.expanded .avatar-circle {
+    transform: translateX(10px);
+}
+
+.avatar-name {
+    opacity: 0;
+    max-width: 0;
+    overflow: hidden;
+    transition: opacity 0.3s, max-width 0.3s;
+    color: #FEF7FF;
+    text-align: center;
+}
+
+.navbar.expanded .avatar-name {
+    opacity: 1;
+    max-width: 150px;
+}
